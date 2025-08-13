@@ -14,6 +14,8 @@ const links = [
     icon: DocumentDuplicateIcon,
   },
   { name: 'Customers', href: '/dashboard/customers', icon: UserGroupIcon },
+  { name: 'Roles', href: '/settings/roles', icon: UserGroupIcon },
+  { name: 'ChangePassword', href: '/settings/change-password', icon: UserGroupIcon },
 ];
 
 export default function NavLinks() {
